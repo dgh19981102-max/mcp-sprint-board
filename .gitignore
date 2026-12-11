@@ -1,0 +1,6 @@
+ui-src/node_modules/
+__pycache__/
+*.pyc
+data/
+board.json
+.DS_Store

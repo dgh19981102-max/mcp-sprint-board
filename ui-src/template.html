@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MCP Sprint Board</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--color-background-primary, #090d16);
+    color: var(--color-text-primary, #f1f5f9);
+    font-family: var(--font-sans, 'Segoe UI', system-ui, -apple-system, sans-serif);
+    padding: 18px;
+  }
+  .shell { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+  .topbar { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+  .kicker { font-size: 11px; font-weight: 800; letter-spacing: 2px; color: #38bdf8; }
+  h1 { font-size: 22px; font-weight: 800; margin-top: 2px; }
+  .metrics { display: flex; align-items: center; gap: 10px; }
+  .pill {
+    background: var(--color-background-secondary, #111827);
+    border: 1px solid var(--color-border-primary, #1e293b);
+    padding: 6px 12px; border-radius: 999px; font-size: 13px;
+  }
+  .status-dot {
+    font-size: 12px; color: #34d399; font-weight: 700;
+    background: rgba(52,211,153,0.12); border: 1px solid rgba(52,211,153,0.35);
+    padding: 6px 12px; border-radius: 999px;
+  }
+  .progress-track { height: 7px; border-radius: 999px; background: #1e293b; overflow: hidden; }
+  .progress-fill { height: 100%; background: linear-gradient(90deg, #38bdf8, #34d399); transition: width 0.25s ease; }
+  .add-bar { display: flex; gap: 8px; }
+  .add-bar input {
+    flex: 1; background: var(--color-background-secondary, #0f172a);
+    border: 1px solid var(--color-border-primary, #334155);
+    color: inherit; padding: 9px 12px; border-radius: 10px; font-size: 13px;
+  }
+  .add-bar select {
+    background: var(--color-background-secondary, #0f172a);
+    border: 1px solid var(--color-border-primary, #334155);
+    color: inherit; padding: 9px 10px; border-radius: 10px; font-size: 13px;
+  }
+  .btn-primary {
+    background: #38bdf8; color: #050811; border: none; padding: 9px 16px;
+    border-radius: 10px; font-weight: 800; font-size: 13px; cursor: pointer;
+  }
+  .board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .col {
+    background: var(--color-background-secondary, #0f172a);
+    border: 1px solid var(--color-border-primary, #1e293b);
+    border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 10px; min-height: 280px;
+  }
+  .col-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 6px; border-bottom: 1px solid #1e293b; }
+  .col-title { font-size: 12px; font-weight: 900; letter-spacing: 1.5px; }
+  .col-count { font-size: 12px; font-weight: 700; color: #94a3b8; background: #1e293b; padding: 2px 8px; border-radius: 999px; }
+  .col-body { display: flex; flex-direction: column; gap: 9px; }
+  .card {
+    background: var(--color-background-tertiary, #161f33);
+    border: 1px solid var(--color-border-secondary, #26334d);
+    border-radius: 11px; padding: 11px; display: flex; flex-direction: column; gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: center; font-size: 11px; }
+  .prio { padding: 2px 7px; border-radius: 6px; font-weight: 800; }
+  .prio-p0 { background: rgba(244,63,94,0.2); color: #fda4af; }
+  .prio-p1 { background: rgba(250,204,21,0.18); color: #fde047; }
+  .prio-p2 { background: rgba(56,189,248,0.18); color: #7dd3fc; }
+  .owner { color: #94a3b8; font-family: Consolas, monospace; }
+  .card-title { font-size: 13.5px; font-weight: 700; line-height: 1.35; }
+  .card-actions { display: flex; gap: 6px; margin-top: 2px; }
+  .btn-mini {
+    background: rgba(56,189,248,0.14); border: 1px solid rgba(56,189,248,0.4);
+    color: #7dd3fc; padding: 4px 9px; border-radius: 7px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+  .btn-advance:hover { background: #38bdf8; color: #050811; }
+  .btn-ask { background: rgba(168,85,247,0.16); border-color: rgba(168,85,247,0.45); color: #d8b4fe; }
+</style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">/*__INLINE_BUNDLE__*/</script>
+</body>
+</html>
