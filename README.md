@@ -4,6 +4,8 @@
 
 ![Live MCP Sprint Board running inside an isolated SEP-1865 AI chat iframe](screenshots/live_mcp_app_in_chat.png)
 
+**▶ Watch the 3-minute build & live E2E walkthrough on YouTube:** [Stop Building Text-Only MCP Servers — Build Your First MCP App (SEP-1865)](https://youtu.be/tSW6DfyV-_I)
+
 ---
 
 ## Architecture (SEP-1865)
